@@ -1,0 +1,6 @@
+# Replace YOUR_DOMAIN with your actual domain (e.g. agent.yourdomain.com)
+# Caddy automatically gets a free SSL certificate via Let's Encrypt.
+
+YOUR_DOMAIN {
+    reverse_proxy localhost:3000
+}

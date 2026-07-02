@@ -1,0 +1,618 @@
+{
+  "version": "1.0",
+  "total_count": 50,
+  "posts": [
+    {
+      "id": "eng_001",
+      "post_type": "engagement",
+      "tags": ["engagement", "community", "general"],
+      "platforms": {
+        "instagram": {
+          "caption": "Genuine question — do you trust buying fairly used phones online in Nigeria? Drop your honest answer below. No judgment, we want to know!\n\nFindall.ng is building a marketplace where trust actually means something.",
+          "hashtags": ["#Findallng", "#NigerianMarketplace", "#OnlineShopping", "#NaijaFinds", "#BuyNigeria", "#UsedPhones", "#NaijaTech", "#LagosDeals"],
+          "cta": "Comment Yes or No below",
+          "image_prompt": "Bold split graphic: left side shows a happy buyer holding a phone, right side shows a confused face looking at a screen. Nigerian street market colors — orange, green, white. Modern flat design."
+        },
+        "facebook": {
+          "caption": "Genuine question for our community — do you trust buying fairly used phones online in Nigeria?\n\nWe've heard the stories on both sides. Tell us your experience. Findall.ng is built to make online buying safer for every Nigerian.",
+          "hashtags": ["#Findallng", "#NigerianMarketplace"],
+          "cta": "Visit findall.ng to buy and sell safely"
+        },
+        "twitter": {
+          "caption": "Do you trust buying fairly used phones online in Nigeria? Yes or No — and why? 👇 #Findallng #NaijaTech",
+          "hashtags": [],
+          "cta": "findall.ng"
+        },
+        "whatsapp": {
+          "caption": "Quick question — do you trust buying used phones online in Nigeria? A lot of people have had bad experiences but Findall.ng is trying to change that. Check it out: findall.ng",
+          "hashtags": [],
+          "cta": "findall.ng"
+        },
+        "threads": {
+          "caption": "Hot take: most Nigerians don't trust online phone sellers — and honestly they have good reasons. What would actually make you comfortable buying a used phone online? #Findallng",
+          "hashtags": ["#Findallng", "#NaijaTech"],
+          "cta": "findall.ng"
+        }
+      }
+    },
+    {
+      "id": "eng_002",
+      "post_type": "engagement",
+      "tags": ["engagement", "debate", "cities"],
+      "platforms": {
+        "instagram": {
+          "caption": "Lagos or Abuja — where do you get the best deals? \n\nLagos people will say Lagos. Abuja people will say Abuja. But what does the data say? Drop your city and your best deal story below!\n\nFindall.ng has listings from every state. Where are you shopping from?",
+          "hashtags": ["#Findallng", "#NigerianMarketplace", "#LagosVsAbuja", "#NaijaDeals", "#AbujaShopping", "#LagosDeals", "#ShopNaija", "#FindallNG"],
+          "cta": "Tell us your city in the comments",
+          "image_prompt": "Playful versus graphic — Lagos skyline vs Abuja city gate illustration, Nigerian flag colors, bold typography, market stall aesthetic overlay"
+        },
+        "facebook": {
+          "caption": "Lagos vs Abuja — where do you actually find the best deals in Nigeria?\n\nWe know this debate will never end, but we want to hear from you. Whether you're buying electronics, fashion, furniture, or phones — which city has better prices and better sellers?\n\nFindall.ng covers all of Nigeria. We want to hear your experience.",
+          "hashtags": ["#Findallng", "#NaijaDeals"],
+          "cta": "Visit findall.ng — listings from across Nigeria"
+        },
+        "twitter": {
+          "caption": "Lagos or Abuja for the best deals? This debate is never ending but let's settle it. Reply with your city 👇 #Findallng #NaijaDeals",
+          "hashtags": [],
+          "cta": "findall.ng"
+        },
+        "whatsapp": {
+          "caption": "Which city has better deals — Lagos or Abuja? Asking for real because Findall.ng has listings from both and I want to know where you're finding the best prices. findall.ng",
+          "hashtags": [],
+          "cta": "findall.ng"
+        },
+        "threads": {
+          "caption": "Nigerians will argue about this forever — Lagos vs Abuja deals. I'm genuinely asking. Reply with data, not just loyalty 😂 #Findallng",
+          "hashtags": ["#Findallng", "#LagosVsAbuja"],
+          "cta": "findall.ng"
+        }
+      }
+    },
+    {
+      "id": "eng_003",
+      "post_type": "engagement",
+      "tags": ["engagement", "question", "savings"],
+      "platforms": {
+        "instagram": {
+          "caption": "What's the most you've ever saved by buying secondhand instead of brand new?\n\nDrop the number in comments. We love to see Nigerians spending smart!\n\nFindall.ng — where every naira counts.",
+          "hashtags": ["#Findallng", "#NigerianMarketplace", "#SaveMoney", "#BuySecondhand", "#NaijaFinds", "#SpendSmart", "#LagosLife", "#NaijaFinance"],
+          "cta": "Drop your savings story below",
+          "image_prompt": "Nigerian naira notes fanned out on a wooden table, warm lighting, Nigerian ankara fabric in the background, savings jar with coins, lifestyle flat-lay"
+        },
+        "facebook": {
+          "caption": "Let's talk money. What's the most you've ever saved by buying fairly used instead of brand new?\n\nWhether it was a car, phone, furniture, or clothes — we want to hear your biggest secondhand win. Findall.ng is where smart Nigerians shop.",
+          "hashtags": ["#Findallng", "#SaveMoney"],
+          "cta": "findall.ng — Nigeria's free marketplace"
+        },
+        "twitter": {
+          "caption": "What's the most you've saved buying secondhand? Drop the number 👇 #Findallng #NaijaSavings",
+          "hashtags": [],
+          "cta": "findall.ng"
+        },
+        "whatsapp": {
+          "caption": "What's the biggest amount you've saved buying fairly used instead of new? Some of the deals on Findall.ng are genuinely unbelievable. Check it: findall.ng",
+          "hashtags": [],
+          "cta": "findall.ng"
+        },
+        "threads": {
+          "caption": "Someone on Findall.ng bought a barely-used generator for half the new price last week. What's your biggest secondhand win? #Findallng #NaijaSavings",
+          "hashtags": ["#Findallng", "#NaijaSavings"],
+          "cta": "findall.ng"
+        }
+      }
+    },
+    {
+      "id": "eng_004",
+      "post_type": "engagement",
+      "tags": ["engagement", "poll", "marketplace"],
+      "platforms": {
+        "instagram": {
+          "caption": "Real talk — what stops most Nigerians from buying online? \n\n1. Fear of being scammed\n2. No one to verify the seller\n3. Payment wahala\n4. Delivery issues\n\nComment your number! This helps us build a better Findall.ng.",
+          "hashtags": ["#Findallng", "#NigerianMarketplace", "#OnlineShopping", "#NaijaBuyers", "#BuyNaija", "#Ecommerce", "#NaijaFinds", "#ShopSafely"],
+          "cta": "Comment your number — help us improve",
+          "image_prompt": "Clean poll-style infographic, four numbered options in bright boxes, Nigerian green and white palette, bold sans-serif font, question mark icon centerpiece"
+        },
+        "facebook": {
+          "caption": "We want to ask you honestly — what's the biggest thing that stops you from buying online in Nigeria?\n\n1. Fear of scam\n2. Can't verify the seller\n3. Payment problems\n4. Delivery issues\n\nComment your number. Your feedback shapes how Findall.ng works.",
+          "hashtags": ["#Findallng", "#EcommerceNG"],
+          "cta": "findall.ng — built for Nigerian buyers"
+        },
+        "twitter": {
+          "caption": "What stops you from buying online in Nigeria? 1-Scam fear 2-Unverified sellers 3-Payment 4-Delivery. Reply with your number 👇 #Findallng",
+          "hashtags": ["#Findallng", "#NaijaEcommerce"],
+          "cta": "findall.ng"
+        },
+        "whatsapp": {
+          "caption": "Honest question — what stops you from buying things online in Nigeria? Is it fear of scam, payment, delivery, or something else? Findall.ng is trying to fix these problems. findall.ng",
+          "hashtags": [],
+          "cta": "findall.ng"
+        },
+        "threads": {
+          "caption": "Nigerian online shopping has real problems and pretending otherwise doesn't help. What's the #1 issue for you? Let's actually talk about this. #Findallng",
+          "hashtags": ["#Findallng", "#NaijaEcommerce"],
+          "cta": "findall.ng"
+        }
+      }
+    },
+    {
+      "id": "eng_005",
+      "post_type": "engagement",
+      "tags": ["engagement", "question", "sellers"],
+      "platforms": {
+        "instagram": {
+          "caption": "Sellers — what's the hardest part of selling online in Nigeria?\n\nGetting buyers? Getting paid? People wasting your time? Delivery stress?\n\nTell us and we'll work on it. Findall.ng is free to list and built for Nigerian sellers.",
+          "hashtags": ["#Findallng", "#NigerianSellers", "#SellOnline", "#NaijaMarketplace", "#ListForFree", "#SmallBusinessNG", "#NaijaBusiness", "#OnlineSeller"],
+          "cta": "Sellers — drop your answer below",
+          "image_prompt": "Nigerian female entrepreneur with phone, products arranged neatly behind her, warm market lighting, confident pose, Findall.ng brand colors subtle in background"
+        },
+        "facebook": {
+          "caption": "We're asking Nigerian sellers directly — what's the hardest part of selling online?\n\nWe know there are many challenges. From getting genuine buyers to getting paid without stress. Share your experience and help us build a platform that actually works for sellers.\n\nFindall.ng — free to list, built for you.",
+          "hashtags": ["#Findallng", "#NaijaMarketplace"],
+          "cta": "List your items free at findall.ng"
+        },
+        "twitter": {
+          "caption": "Nigerian sellers — what's your biggest online selling pain point? Drop it below. We're listening. #Findallng #NaijaSellers",
+          "hashtags": [],
+          "cta": "findall.ng"
+        },
+        "whatsapp": {
+          "caption": "Quick one for sellers — what's the most frustrating part of selling things online in Nigeria? Your answer helps make Findall.ng better for everyone. findall.ng",
+          "hashtags": [],
+          "cta": "findall.ng"
+        },
+        "threads": {
+          "caption": "The Nigerian seller experience is underrated as a struggle. Time wasters, fake buyers, payment drama. What's your top frustration? #Findallng #NaijaSellers",
+          "hashtags": ["#Findallng", "#NaijaSellers"],
+          "cta": "findall.ng"
+        }
+      }
+    },
+    {
+      "id": "edu_001",
+      "post_type": "educational",
+      "tags": ["educational", "how_to_list", "sellers"],
+      "platforms": {
+        "instagram": {
+          "caption": "Your listing is getting ignored? Here's why — and how to fix it. Save this post.\n\nFindall.ng sellers who do these 5 things get 3x more views.",
+          "hashtags": ["#Findallng", "#NigerianMarketplace", "#SellOnline", "#SellerTips", "#NaijaSellers", "#ListForFree", "#OnlineSelling", "#NaijaBusiness"],
+          "cta": "Save this + list your item at findall.ng",
+          "image_prompt": "Educational carousel starter slide, clean white background, bold headline text, upward trending chart icon, Nigerian green accent color, modern sans-serif",
+          "carousel_slides": [
+            {"slide_number": 1, "headline": "Why Nobody Is Buying Your Listing", "body": "5 fixes that actually work on Findall.ng", "design_note": "Bold black on white, red underline accent"},
+            {"slide_number": 2, "headline": "1. Your Photos Are Killing Your Sale", "body": "Take photos in natural daylight. Show all angles. No blurry shots. Clean background. Buyers buy with their eyes first.", "design_note": "Before/after photo comparison layout"},
+            {"slide_number": 3, "headline": "2. Your Price Has No Context", "body": "Don't just say ₦50,000. Say '₦50,000 — was ₦120,000 new, used only 3 months.' Give buyers a reason to feel the deal.", "design_note": "Price tag graphic, green = your price, grey = original"},
+            {"slide_number": 4, "headline": "3. Your Description Is Too Short", "body": "Include condition, age, why you're selling, what's included. The more honest detail you give, the more trust you build.", "design_note": "Checklist format, each point with green tick"},
+            {"slide_number": 5, "headline": "4. You're Not Responding Fast", "body": "Buyers move on in minutes. Check your messages regularly. A fast reply builds trust and closes deals.", "design_note": "Clock icon, message notification graphic"},
+            {"slide_number": 6, "headline": "Start Selling Smarter", "body": "List for free on Findall.ng today. Takes 2 minutes.", "design_note": "Findall.ng branding, CTA button, green background"}
+          ]
+        },
+        "facebook": {
+          "caption": "If your listing on Findall.ng isn't getting views, these are the most common reasons:\n\n1. Poor quality photos — take pictures in daylight, show all angles\n2. No price context — explain why the price is fair\n3. Too-short description — buyers want details and honesty\n4. Slow replies — respond within the hour or lose the buyer\n5. Wrong category — make sure your item is listed where buyers look\n\nFix these and watch your listing move. List free at findall.ng.",
+          "hashtags": ["#Findallng", "#SellerTips"],
+          "cta": "List your item free at findall.ng"
+        },
+        "twitter": {
+          "caption": "Your Findall.ng listing getting zero views? Fix these: bad photos, no price context, short description, slow replies. Small changes, big difference. #Findallng #SellerTips",
+          "hashtags": [],
+          "cta": "findall.ng"
+        },
+        "whatsapp": {
+          "caption": "If you have something listed on Findall.ng and nobody is contacting you, here's what to check: better photos (natural light), add more description, put context around your price. These small changes make a big difference. findall.ng",
+          "hashtags": [],
+          "cta": "findall.ng"
+        },
+        "threads": {
+          "caption": "Sellers who put effort into their Findall.ng listings get 3x more inquiries. Better photos. Honest description. Fast replies. It's not complicated. #Findallng #SellerTips",
+          "hashtags": ["#Findallng", "#SellerTips"],
+          "cta": "findall.ng"
+        }
+      }
+    },
+    {
+      "id": "edu_002",
+      "post_type": "educational",
+      "tags": ["educational", "spot_fakes", "safety"],
+      "platforms": {
+        "instagram": {
+          "caption": "Before you send that transfer — read this. 5 signs a listing might be fake. Save this post and share it.\n\nFindall.ng cares about keeping you safe.",
+          "hashtags": ["#Findallng", "#NigerianMarketplace", "#SpotFakes", "#OnlineSafety", "#NaijaBuyers", "#ScamAlert", "#BuyerBeware", "#SafeShopping"],
+          "cta": "Save this. Share with someone who shops online.",
+          "image_prompt": "Warning-style infographic, bold red and white, large warning icon, Nigerian marketplace background blur, strong typography",
+          "carousel_slides": [
+            {"slide_number": 1, "headline": "5 Signs That Listing Might Be Fake", "body": "Don't send money first. Read this.", "design_note": "Red background, white text, warning icon"},
+            {"slide_number": 2, "headline": "1. Price Too Good To Be True", "body": "New iPhone 15 for ₦80k? That's a trap. Research current market prices before you get excited.", "design_note": "Price comparison graphic, red X mark"},
+            {"slide_number": 3, "headline": "2. Only Stock Photos", "body": "Ask for a live video of the actual item before paying anything. Legit sellers have nothing to hide.", "design_note": "Blurry stock photo vs clear real photo split"},
+            {"slide_number": 4, "headline": "3. Pressure to Pay Fast", "body": "'Another buyer is coming in an hour' — this is a pressure tactic. Real sellers can wait for you to verify.", "design_note": "Clock pressure graphic, countdown illustration"},
+            {"slide_number": 5, "headline": "4. Won't Meet in Public", "body": "Bank lobbies, police stations, or busy markets. Legit sellers have no problem meeting publicly.", "design_note": "Safe meetup location icons, green checkmarks"},
+            {"slide_number": 6, "headline": "Stay Safe on Findall.ng", "body": "Report any suspicious listing. We monitor and remove fake listings. Your safety matters.", "design_note": "Findall.ng shield logo, safety badge graphic"}
+          ]
+        },
+        "facebook": {
+          "caption": "Online shopping safety in Nigeria — this post could save you money.\n\n5 signs a listing might be fake:\n\n1. The price is impossibly low — if it feels too good to be true, it is\n2. Only stock photos, no real images of the actual item\n3. Seller pushes you to pay quickly — 'another buyer is coming'\n4. Won't agree to meet in a public place\n5. Asks for full payment before you see the item\n\nOn Findall.ng, you can report suspicious listings and we'll investigate. Stay safe, stay smart.",
+          "hashtags": ["#Findallng", "#OnlineSafety"],
+          "cta": "Report suspicious listings at findall.ng"
+        },
+        "twitter": {
+          "caption": "5 signs an online listing might be fake: too-low price, stock photos only, payment pressure, won't meet publicly, wants full payment first. Stay safe out there. #Findallng #ScamAlert",
+          "hashtags": [],
+          "cta": "findall.ng"
+        },
+        "whatsapp": {
+          "caption": "Before you pay anyone online, check these 5 things: price seems too low, no real photos of the item, they're rushing you to pay, they won't meet in public, they want full payment upfront. If you see any of these — walk away. Safe buying starts at findall.ng",
+          "hashtags": [],
+          "cta": "findall.ng"
+        },
+        "threads": {
+          "caption": "Nigerians lose money to online listing scams every week because the red flags were visible and ignored. The most common one? Pressure to pay fast. Never rush. #Findallng #StaySafe",
+          "hashtags": ["#Findallng", "#ScamAlert"],
+          "cta": "findall.ng"
+        }
+      }
+    },
+    {
+      "id": "edu_003",
+      "post_type": "educational",
+      "tags": ["educational", "negotiate", "buyers"],
+      "platforms": {
+        "instagram": {
+          "caption": "How to negotiate like a pro on Findall.ng — without being rude or losing the deal. This is what works.\n\nSave this before your next purchase.",
+          "hashtags": ["#Findallng", "#NigerianMarketplace", "#NegotiationTips", "#BuyerTips", "#NaijaFinds", "#ShopSmart", "#OnlineDeals", "#SaveMoney"],
+          "cta": "Save this. Shop at findall.ng",
+          "image_prompt": "Two cartoon figures negotiating, handshake in middle, Nigerian market background, friendly colors — green and orange, clean illustration style",
+          "carousel_slides": [
+            {"slide_number": 1, "headline": "How to Negotiate on Findall.ng", "body": "Get the best price without burning bridges", "design_note": "Handshake illustration, warm Nigerian colors"},
+            {"slide_number": 2, "headline": "1. Do Your Research First", "body": "Check 3-5 similar listings before offering. If ₦80k is the going rate and they want ₦85k, start at ₦75k — not ₦40k.", "design_note": "Research magnifying glass icon, price comparison"},
+            {"slide_number": 3, "headline": "2. Open With Respect", "body": "'Please can you do ₦X?' works better than 'Your price is too high.' Sellers lower prices for buyers they like.", "design_note": "Speech bubble with polite message, green tick"},
+            {"slide_number": 4, "headline": "3. Give a Real Reason", "body": "'I'm buying today and can pay cash' or 'I'll pickup myself so you save on delivery' are reasons sellers respond to.", "design_note": "Reason + benefit split graphic"},
+            {"slide_number": 5, "headline": "4. Know When to Stop", "body": "If a seller holds firm after two offers and the price is fair, take it or leave it gracefully. Don't waste anyone's time.", "design_note": "Stop sign in friendly style, final handshake"}
+          ]
+        },
+        "facebook": {
+          "caption": "Negotiating online in Nigeria is an art. Here's how to do it well and actually get the price you want:\n\n1. Research the market price first — know what's fair before you offer\n2. Always be respectful — sellers give better prices to buyers they like\n3. Give a genuine reason — 'I'm buying today' or 'I can pick up myself' work well\n4. Make a realistic first offer — not half the asking price\n5. Know when the deal is already good — don't haggle a fair deal to death\n\nFind great deals on Findall.ng today.",
+          "hashtags": ["#Findallng", "#BuyerTips"],
+          "cta": "Start shopping at findall.ng"
+        },
+        "twitter": {
+          "caption": "Negotiation tip: research 3 similar listings first. Then offer 10-15% below asking with a real reason. Works every time on Findall.ng. #Findallng #BuyerTips",
+          "hashtags": [],
+          "cta": "findall.ng"
+        },
+        "whatsapp": {
+          "caption": "Want to negotiate better prices on Findall.ng? First, check what similar items are going for. Then make a reasonable offer with a real reason — like 'I'm buying today' or 'I'll come pick it up.' Sellers respond well to respect and readiness. findall.ng",
+          "hashtags": [],
+          "cta": "findall.ng"
+        },
+        "threads": {
+          "caption": "The way Nigerians negotiate online: offer half price, get ignored, move on. Better approach: research first, offer 15% less with a reason, close the deal. #Findallng #NegotiationTips",
+          "hashtags": ["#Findallng", "#NegotiationTips"],
+          "cta": "findall.ng"
+        }
+      }
+    },
+    {
+      "id": "edu_004",
+      "post_type": "educational",
+      "tags": ["educational", "buyer_tips", "general"],
+      "platforms": {
+        "instagram": {
+          "caption": "First time buying on Findall.ng? Here's everything you need to know to buy safely and confidently. Thread incoming — save this.\n\nFindall.ng — Nigeria's free marketplace.",
+          "hashtags": ["#Findallng", "#NigerianMarketplace", "#FirstTimeBuyer", "#BuyerGuide", "#SafeShopping", "#NaijaDeals", "#OnlineMarket", "#ShopNaija"],
+          "cta": "Start your first purchase at findall.ng",
+          "image_prompt": "Friendly step-by-step guide illustration, numbered steps in circles, Nigerian buyer holding phone, clean modern design, Findall.ng green accents",
+          "carousel_slides": [
+            {"slide_number": 1, "headline": "First Time Buying on Findall.ng?", "body": "Read this before you send a kobo", "design_note": "Welcoming, clean design, Nigerian flag colors subtle"},
+            {"slide_number": 2, "headline": "Step 1: Search and Filter", "body": "Use the search bar and filter by location and price range. Local listings mean no delivery stress.", "design_note": "Search bar mockup, location pin icon"},
+            {"slide_number": 3, "headline": "Step 2: Check the Seller Profile", "body": "How long have they been on Findall.ng? Do they have reviews? A seller with history is a safer bet.", "design_note": "Profile card with star ratings"},
+            {"slide_number": 4, "headline": "Step 3: Ask Questions First", "body": "Don't rush to pay. Ask about condition, age, reason for selling. A genuine seller will answer everything.", "design_note": "Chat bubble with question marks"},
+            {"slide_number": 5, "headline": "Step 4: Meet in a Safe Location", "body": "Bank lobby, shopping mall, or police station for big items. Never at someone's home for a first meeting.", "design_note": "Safe locations icons, green checkmarks"},
+            {"slide_number": 6, "headline": "Welcome to Findall.ng", "body": "Millions of Nigerians buy and sell here every month. Your safe deal is waiting.", "design_note": "Celebration graphic, CTA button"}
+          ]
+        },
+        "facebook": {
+          "caption": "If you've never bought anything on Findall.ng before, here's your starter guide:\n\n1. Search and filter by your location — local pickups are safest\n2. Check the seller's profile and reviews before messaging\n3. Ask questions before paying — condition, age, reason for selling\n4. Meet in a public place for item inspection\n5. Only pay after you've seen and confirmed the item\n\nMillions of Nigerians already use Findall.ng. Join them at findall.ng.",
+          "hashtags": ["#Findallng", "#FirstTimeBuyer"],
+          "cta": "Start shopping at findall.ng"
+        },
+        "twitter": {
+          "caption": "New to Findall.ng? Search local, check seller profile, ask questions before paying, meet in public. That's it — safe buying in 4 steps. #Findallng #BuyerGuide",
+          "hashtags": [],
+          "cta": "findall.ng"
+        },
+        "whatsapp": {
+          "caption": "If you've never bought on Findall.ng, it's simple: search for what you need, check the seller's history, ask questions, meet in a safe spot to inspect before paying. That's all it takes. Try it today: findall.ng",
+          "hashtags": [],
+          "cta": "findall.ng"
+        },
+        "threads": {
+          "caption": "Findall.ng buying guide: search local, vet the seller, ask questions, meet in public. Don't skip any step. #Findallng #BuyerGuide",
+          "hashtags": ["#Findallng", "#BuyerGuide"],
+          "cta": "findall.ng"
+        }
+      }
+    },
+    {
+      "id": "edu_005",
+      "post_type": "educational",
+      "tags": ["educational", "seller_tips", "get_seen"],
+      "platforms": {
+        "instagram": {
+          "caption": "Why does your neighbour's listing sell in 2 days and yours sits for 2 weeks? Here's the difference. Save this.\n\nFindall.ng sellers — this one's for you.",
+          "hashtags": ["#Findallng", "#NigerianMarketplace", "#SellerTips", "#SellFaster", "#GetSeen", "#NaijaSellers", "#ListForFree", "#OnlineBusiness"],
+          "cta": "Apply these and repost your listing at findall.ng",
+          "image_prompt": "Two phone screens side by side: left shows a bad listing with one blurry photo, right shows a great listing with 5 clear photos and good description. Nigerian marketplace aesthetic.",
+          "carousel_slides": [
+            {"slide_number": 1, "headline": "Why Your Listing Isn't Selling", "body": "And exactly how to fix it", "design_note": "Bold contrast design, before/after theme"},
+            {"slide_number": 2, "headline": "Use All 5 Photo Slots", "body": "Buyers want to see the item from every angle. Front, back, sides, close-up of any defects. More photos = more trust.", "design_note": "5-photo grid layout mockup"},
+            {"slide_number": 3, "headline": "Write a Title That Matches Searches", "body": "Don't write 'Samsung Phone'. Write 'Samsung Galaxy A54 256GB Black — Lagos'. Include model, size, color, location.", "design_note": "Search bar with good vs bad title comparison"},
+            {"slide_number": 4, "headline": "Respond Within 30 Minutes", "body": "Buyers message multiple sellers. The first one to respond professionally almost always wins the sale.", "design_note": "Response time clock graphic, green for fast"},
+            {"slide_number": 5, "headline": "Refresh Your Listing Weekly", "body": "Delete and repost if you have to. Fresh listings rank higher and get more eyes. Stay at the top.", "design_note": "Calendar refresh icon, upward arrow"}
+          ]
+        },
+        "facebook": {
+          "caption": "Sellers — if your item has been sitting on Findall.ng for weeks, here's what to check:\n\n1. Are you using all 5 photo slots? Fill them with clear, well-lit images\n2. Is your title specific? Include brand, model, condition, and location\n3. Are you responding quickly? First response often wins the sale\n4. Is your price competitive? Check similar listings and adjust if needed\n5. When did you last refresh? Delete and relist to get back to the top\n\nList for free and sell faster at findall.ng.",
+          "hashtags": ["#Findallng", "#SellerTips"],
+          "cta": "Relist your item now at findall.ng"
+        },
+        "twitter": {
+          "caption": "Findall.ng seller tip: fill all photo slots, write a specific title with model+location, respond in under 30 mins. These 3 things alone will double your inquiries. #Findallng #SellerTips",
+          "hashtags": [],
+          "cta": "findall.ng"
+        },
+        "whatsapp": {
+          "caption": "Selling something on Findall.ng and getting no calls? Quick fixes: use all 5 photo slots, write a specific title, reply to messages fast. These small things make a huge difference. findall.ng",
+          "hashtags": [],
+          "cta": "findall.ng"
+        },
+        "threads": {
+          "caption": "Findall.ng seller secret: the listings that sell fastest all have 5 clear photos, specific titles, and fast response times. Coincidence? Never. #Findallng #SellerTips",
+          "hashtags": ["#Findallng", "#SellerTips"],
+          "cta": "findall.ng"
+        }
+      }
+    },
+    {
+      "id": "brand_001",
+      "post_type": "brand_storytelling",
+      "tags": ["brand", "trust", "origin"],
+      "platforms": {
+        "instagram": {
+          "caption": "Findall.ng was built with one idea: every Nigerian deserves a free, fair place to buy and sell.\n\nNo listing fees. No hidden charges. Just Nigerians helping Nigerians trade honestly.\n\nThis is why we exist.",
+          "hashtags": ["#Findallng", "#NigerianMarketplace", "#MadeForNigeria", "#FreeMarketplace", "#BuyNaija", "#SellNaija", "#NaijaProud", "#NigeriaFirst"],
+          "cta": "Join us at findall.ng — always free",
+          "image_prompt": "Warm brand story graphic, split image: Nigerian seller smiling with product on one side, buyer looking satisfied on other side, connecting hands in center, Findall.ng logo subtle in corner, earthy warm tones"
+        },
+        "facebook": {
+          "caption": "Findall.ng started with a simple belief: buying and selling should be accessible to every Nigerian — not just those who can afford platform fees.\n\nWe built a marketplace that is completely free to list on, easy to use, and focused on trust between real people.\n\nEvery seller is a real Nigerian. Every listing is a real opportunity. And every transaction brings two Nigerians together.\n\nThis is what we're building. Join us at findall.ng.",
+          "hashtags": ["#Findallng", "#NigerianMarketplace"],
+          "cta": "Join millions of Nigerians at findall.ng"
+        },
+        "twitter": {
+          "caption": "Findall.ng was built so that buying and selling in Nigeria doesn't have to cost you extra. Free to list. Free to buy. Always. #Findallng #NigerianMarketplace",
+          "hashtags": [],
+          "cta": "findall.ng"
+        },
+        "whatsapp": {
+          "caption": "Findall.ng was built for Nigerians who deserve a free, honest marketplace. No listing fees. No gimmicks. Just real buyers and sellers. Check it out: findall.ng",
+          "hashtags": [],
+          "cta": "findall.ng"
+        },
+        "threads": {
+          "caption": "Free to list. Free to buy. Built in Nigeria, for Nigerians. Findall.ng is what a marketplace should actually be. #Findallng",
+          "hashtags": ["#Findallng", "#MadeForNigeria"],
+          "cta": "findall.ng"
+        }
+      }
+    },
+    {
+      "id": "brand_002",
+      "post_type": "brand_storytelling",
+      "tags": ["brand", "community", "sellers"],
+      "platforms": {
+        "instagram": {
+          "caption": "Behind every listing on Findall.ng is a real Nigerian story.\n\nA student clearing out books to pay rent. A mother selling baby clothes her kids outgrew. An entrepreneur growing one item at a time.\n\nThis is Nigerian commerce. Real, human, and powered by Findall.ng.",
+          "hashtags": ["#Findallng", "#NigerianMarketplace", "#NaijaStories", "#RealNigeria", "#NaijaCommunity", "#EveryNairaMatters", "#HumanMarketplace", "#NigeriaProud"],
+          "cta": "Tell your story on findall.ng",
+          "image_prompt": "Collage of diverse Nigerian sellers: young man with electronics, market woman with produce, female student with books, older man with furniture. Warm, documentary-style photography aesthetic."
+        },
+        "facebook": {
+          "caption": "Every listing on Findall.ng has a story behind it.\n\nSome sellers are clearing space. Some are building businesses. Some are trying to make ends meet between paychecks.\n\nWe don't see listings — we see people. And we built Findall.ng to give every one of them a fair chance to sell.\n\nYour turn. List your item for free today.",
+          "hashtags": ["#Findallng", "#NaijaCommunity"],
+          "cta": "List for free at findall.ng"
+        },
+        "twitter": {
+          "caption": "Behind every Findall.ng listing is a real Nigerian with a real reason to sell. We exist to give them the best chance. #Findallng #NaijaCommunity",
+          "hashtags": [],
+          "cta": "findall.ng"
+        },
+        "whatsapp": {
+          "caption": "Every item on Findall.ng has a real person behind it. A real story. We built this platform to make sure every Nigerian has a fair place to trade. findall.ng",
+          "hashtags": [],
+          "cta": "findall.ng"
+        },
+        "threads": {
+          "caption": "The most human thing about Findall.ng is that every listing is a real Nigerian trying to do something real. That's what makes it different. #Findallng",
+          "hashtags": ["#Findallng", "#NaijaCommunity"],
+          "cta": "findall.ng"
+        }
+      }
+    },
+    {
+      "id": "brand_003",
+      "post_type": "brand_storytelling",
+      "tags": ["brand", "milestone", "growth"],
+      "platforms": {
+        "instagram": {
+          "caption": "Nigerians are trading smarter every day on Findall.ng. The marketplace is growing — and the deals keep getting better.\n\nJoin the community. Your next great find is already listed.",
+          "hashtags": ["#Findallng", "#NigerianMarketplace", "#NaijaMarketplace", "#GrowthNG", "#ShopNaija", "#SellNaija", "#NigeriaBuilds", "#NaijaTech"],
+          "cta": "Join findall.ng today",
+          "image_prompt": "Dynamic upward growth graphic, Nigerian map outline with glowing connection points across cities, modern tech aesthetic, green and white Nigerian colors, data visualization style"
+        },
+        "facebook": {
+          "caption": "Findall.ng is growing — and it's because Nigerians like you believe in buying and selling without barriers.\n\nEvery new listing added, every deal closed, every satisfied buyer and seller makes this marketplace stronger for everyone.\n\nThank you for being part of this. Keep trading on findall.ng.",
+          "hashtags": ["#Findallng", "#NigerianMarketplace"],
+          "cta": "Continue trading at findall.ng"
+        },
+        "twitter": {
+          "caption": "Findall.ng is growing because Nigerian buyers and sellers are finally getting the marketplace they deserve. Keep trading. #Findallng #NaijaMarketplace",
+          "hashtags": [],
+          "cta": "findall.ng"
+        },
+        "whatsapp": {
+          "caption": "The Findall.ng community keeps growing because it actually works for Nigerian buyers and sellers. More listings, better deals, safer trades. Join in: findall.ng",
+          "hashtags": [],
+          "cta": "findall.ng"
+        },
+        "threads": {
+          "caption": "Findall.ng growth is driven by one thing: Nigerians finding real value there. That's not marketing — it's just what happens when a platform actually works. #Findallng",
+          "hashtags": ["#Findallng", "#NaijaMarketplace"],
+          "cta": "findall.ng"
+        }
+      }
+    },
+    {
+      "id": "listing_001",
+      "post_type": "listing",
+      "tags": ["listing", "electronics", "fallback"],
+      "platforms": {
+        "instagram": {
+          "caption": "Deal alert on Findall.ng! Someone is parting with a clean phone at a price that makes sense.\n\nDon't sleep on it — good deals disappear fast on this platform.\n\nCheck the link in bio for current listings near you.",
+          "hashtags": ["#Findallng", "#NigerianMarketplace", "#PhoneDeals", "#LagosDeals", "#NaijaTech", "#BuyNigeria", "#UsedPhones", "#SmartShopping"],
+          "cta": "Tap the link in bio for current deals",
+          "image_prompt": "Clean phone product shot on warm Nigerian fabric background, natural light, Lagos lifestyle aesthetic, slight bokeh background, 1:1 ratio for Instagram"
+        },
+        "facebook": {
+          "caption": "Looking for a quality phone at a fair price in Nigeria? Findall.ng has hundreds of verified listings across Lagos, Abuja, Port Harcourt, and more.\n\nBrowse current phone listings and find a deal that works for you. All sellers on Findall.ng are real Nigerians.\n\nVisit findall.ng to search by your location.",
+          "hashtags": ["#Findallng", "#PhoneDeals"],
+          "cta": "Browse listings at findall.ng"
+        },
+        "twitter": {
+          "caption": "Good phone deals on Findall.ng right now. Real sellers, real prices, no middleman. Check current listings at findall.ng #Findallng #PhoneDeals",
+          "hashtags": [],
+          "cta": "findall.ng"
+        },
+        "whatsapp": {
+          "caption": "If you're looking for a quality phone without breaking the bank, Findall.ng has some really good listings right now from verified sellers across Nigeria. Check it: findall.ng",
+          "hashtags": [],
+          "cta": "findall.ng"
+        },
+        "threads": {
+          "caption": "The phone deals on Findall.ng are actually decent right now. Real sellers, real prices. No one is overpaying if they search first. #Findallng #PhoneDeals",
+          "hashtags": ["#Findallng", "#PhoneDeals"],
+          "cta": "findall.ng"
+        }
+      }
+    },
+    {
+      "id": "listing_002",
+      "post_type": "listing",
+      "tags": ["listing", "furniture", "fallback"],
+      "platforms": {
+        "instagram": {
+          "caption": "Moving? Downsizing? Someone on Findall.ng has exactly what you need.\n\nFurniture listings from across Nigeria — Lagos, Abuja, PH and more. Real sellers. Fair prices.\n\nCheck the link in bio.",
+          "hashtags": ["#Findallng", "#NigerianMarketplace", "#FurnitureNaija", "#LagosApartment", "#HomeDecorNG", "#NigerianHomes", "#UsedFurniture", "#AffordableLiving"],
+          "cta": "See furniture listings — link in bio",
+          "image_prompt": "Stylish Nigerian apartment corner with a clean used sofa, warm afternoon light through window, Lagos apartment aesthetic, cozy and aspirational"
+        },
+        "facebook": {
+          "caption": "Furnishing a new apartment in Nigeria doesn't have to cost a fortune.\n\nFindall.ng has quality used furniture listings from Nigerians across the country — sofas, dining sets, beds, wardrobes, and more. All at prices that make sense.\n\nSearch by your city and find what you need at findall.ng.",
+          "hashtags": ["#Findallng", "#FurnitureNaija"],
+          "cta": "Browse furniture at findall.ng"
+        },
+        "twitter": {
+          "caption": "Furnishing a new place in Nigeria? Check used furniture listings on Findall.ng before buying new. Save serious money. #Findallng #FurnitureNaija",
+          "hashtags": [],
+          "cta": "findall.ng"
+        },
+        "whatsapp": {
+          "caption": "Setting up a new apartment? Before you buy brand new furniture, check Findall.ng. There are quality used pieces across Lagos, Abuja and PH at great prices. findall.ng",
+          "hashtags": [],
+          "cta": "findall.ng"
+        },
+        "threads": {
+          "caption": "Nigerian apartments are expensive enough. Don't add to it by buying new furniture when there are quality used pieces on Findall.ng for half the price. #Findallng",
+          "hashtags": ["#Findallng", "#FurnitureNaija"],
+          "cta": "findall.ng"
+        }
+      }
+    },
+    {
+      "id": "listing_003",
+      "post_type": "listing",
+      "tags": ["listing", "fashion", "fallback"],
+      "platforms": {
+        "instagram": {
+          "caption": "Naija fashion for a fraction of the price. Real sellers, real style on Findall.ng.\n\nDesigner pieces, fairly used clothes, and one-of-a-kind finds — all listed by Nigerians for Nigerians.\n\nShop the link in bio.",
+          "hashtags": ["#Findallng", "#NigerianMarketplace", "#NaijaFashion", "#ThriftedNG", "#UsedFashion", "#AffordableFashion", "#LagosStyle", "#BuyNigeria"],
+          "cta": "Shop fashion finds — link in bio",
+          "image_prompt": "Stylish flat-lay of clothing items, ankara fabric in background, clean white surface, Nigerian fashion aesthetic, warm natural light, fashion magazine editorial style"
+        },
+        "facebook": {
+          "caption": "Great style doesn't have to cost a fortune in Nigeria.\n\nFindall.ng has fashion listings — clothes, shoes, bags, and accessories — from Nigerians all over the country. From designer to everyday wear, at prices that actually make sense.\n\nBrowse fashion listings at findall.ng.",
+          "hashtags": ["#Findallng", "#NaijaFashion"],
+          "cta": "Browse fashion at findall.ng"
+        },
+        "twitter": {
+          "caption": "Nigerian fashion finds on Findall.ng — designer, thrifted, barely-used pieces at honest prices. Real sellers, real style. #Findallng #NaijaFashion",
+          "hashtags": [],
+          "cta": "findall.ng"
+        },
+        "whatsapp": {
+          "caption": "You don't have to overpay for great style in Nigeria. Findall.ng has fashion listings — clothes, shoes, bags — at prices that make sense. From real sellers across the country. findall.ng",
+          "hashtags": [],
+          "cta": "findall.ng"
+        },
+        "threads": {
+          "caption": "The fashion finds on Findall.ng are genuinely good. Designer pieces, barely-used shoes, quality bags — all from real Nigerian sellers at real prices. #Findallng #NaijaFashion",
+          "hashtags": ["#Findallng", "#NaijaFashion"],
+          "cta": "findall.ng"
+        }
+      }
+    },
+    {
+      "id": "deal_001",
+      "post_type": "deal_of_week",
+      "tags": ["deal_of_week", "electronics", "fallback"],
+      "platforms": {
+        "instagram": {
+          "caption": "DEAL OF THE WEEK on Findall.ng!\n\nThis week's pick is an absolute steal — and it won't be there long. We found something special for you. Check the link in bio for this week's featured deal.\n\nFindall.ng — where deals find YOU.",
+          "hashtags": ["#Findallng", "#NigerianMarketplace", "#DealOfTheWeek", "#NaijaDeals", "#WeeklyDeal", "#BestDeal", "#ShopNaija", "#FindallDeal"],
+          "cta": "See this week's deal — link in bio",
+          "image_prompt": "Premium product reveal graphic, spotlight on item, gold and green color scheme, DEAL OF THE WEEK badge, Nigerian marketplace feel, high energy visual",
+          "reels_script": {
+            "hook": "This deal on Findall.ng made us stop scrolling — and it'll do the same to you.",
+            "body": "Every week we find the single best listing on Findall.ng and feature it here. This week's pick is jaw-dropping. Real seller. Verified listing. Price that makes sense in this economy.",
+            "cta": "Tap the link in bio before someone else does. Free to view, free to contact the seller. That's Findall.ng.",
+            "music_suggestion": "Afrobeats upbeat, energetic, 120+ BPM"
+          },
+          "carousel_slides": [
+            {"slide_number": 1, "headline": "Deal of the Week", "body": "This week's best listing on Findall.ng", "design_note": "Gold star badge, dark background, high contrast"},
+            {"slide_number": 2, "headline": "Why This Deal?", "body": "We looked at hundreds of listings. This one had the best price, best photos, and most responsive seller.", "design_note": "Trophy icon, deal criteria checklist"},
+            {"slide_number": 3, "headline": "How to Get It", "body": "1. Click the link in bio\n2. Find this listing\n3. Message the seller today", "design_note": "3-step numbered guide, action-oriented"},
+            {"slide_number": 4, "headline": "Don't Wait", "body": "Last week's Deal of the Week sold within 24 hours. This one won't last either.", "design_note": "Countdown clock, urgency without pressure"},
+            {"slide_number": 5, "headline": "Find More at Findall.ng", "body": "Every week, new deals. Always free. Only Nigerian sellers.", "design_note": "Findall.ng brand close-out slide"}
+          ]
+        },
+        "facebook": {
+          "caption": "DEAL OF THE WEEK — Found on Findall.ng.\n\nEvery Friday, we feature the single most compelling listing we found that week. This week did not disappoint.\n\nReal seller. Real price. Real deal. Check findall.ng for this week's featured listing.",
+          "hashtags": ["#Findallng", "#DealOfTheWeek"],
+          "cta": "See this week's deal at findall.ng"
+        },
+        "twitter": {
+          "caption": "DEAL OF THE WEEK on Findall.ng is live. We found something special this Friday. Check it before it's gone. #Findallng #DealOfTheWeek",
+          "hashtags": [],
+          "cta": "findall.ng"
+        },
+        "whatsapp": {
+          "caption": "Our Deal of the Week on Findall.ng is something else this Friday. We found a listing that's genuinely too good to ignore. Check it now before someone else does: findall.ng",
+          "hashtags": [],
+          "cta": "findall.ng"
+        },
+        "threads": {
+          "caption": "Findall.ng Deal of the Week is up. We only feature listings that genuinely stand out. This Friday's pick is different. #Findallng #DealOfTheWeek",
+          "hashtags": ["#Findallng", "#DealOfTheWeek"],
+          "cta": "findall.ng"
+        }
+      }
+    }
+  ]
+}

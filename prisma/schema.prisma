@@ -1,0 +1,288 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
+}
+
+// ─── Product ──────────────────────────────────────────────
+model Product {
+  id        String   @id @default(cuid())
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  isActive  Boolean  @default(true)
+
+  // Identity
+  name             String
+  tagline          String
+  websiteUrl       String
+  niche            String
+  category         String
+
+  // Audience
+  targetAudience   String
+  painPoints       String[]
+  uniqueValueProps String[]
+  sellingAngles    String[]   // rotating bank of high-converting angles for brief generation
+  ctaText          String
+  pricingAnchor    String
+
+  // Influencer persona
+  influencerName              String
+  influencerBackstory         String
+  influencerSpeakingStyle     String
+  influencerReferenceImageUrl String?
+  influencerVoiceId           String
+  influencerVoiceSettings     Json     // { stability, similarityBoost, style }
+
+  // Brand voice
+  brandTone        String
+  avoidPhrases     String[]
+  signaturePhrases String[]
+  emojiStyle       String   @default("minimal")
+
+  // Content strategy
+  contentPillars  Json  // Array<{ name, weight, description }>
+  hookPreferences Json  // { preferred: HookPattern[], avoided: HookPattern[] }
+
+  // Video production
+  videoConfig          Json     // { brandColors, captionStyle, fontDisplay, overlayStyle, targetDurationSeconds, aspectRatio }
+  logoUrl              String?
+  backgroundMusicUrl   String?
+
+  // Platform config
+  tiktokEnabled      Boolean  @default(true)
+  tiktokHandle       String?
+  tiktokTimezone     String   @default("Europe/London")
+  tiktokPeakSlots    String[]
+  instagramEnabled   Boolean  @default(true)
+  instagramHandle    String?
+  instagramTimezone  String   @default("Europe/London")
+  instagramPeakSlots String[]
+
+  // Trend scouting
+  trendKeywords    String[]
+  trendRegion      String   @default("GB")
+  subredditSources String[]
+  competitors      String[]
+  coreTags         String[]
+  seedKeywords     String[]
+
+  // Cost guardrails
+  maxVideosPerDay          Int @default(6)
+  maxElevenLabsCharsPerDay Int @default(5000)
+
+  // Relations
+  images           ProductImage[]
+  trendSignals     TrendSignal[]
+  contentBriefs    ContentBrief[]
+  postSchedules    PostSchedule[]
+  strategyMemories StrategyMemory[]
+
+  @@map("products")
+  @@index([isActive])
+}
+
+// ─── Product Images ───────────────────────────────────────
+model ProductImage {
+  id        String   @id @default(cuid())
+  productId String
+  product   Product  @relation(fields: [productId], references: [id], onDelete: Cascade)
+
+  type      String   // 'logo' | 'influencer_reference' | 'product_screenshot' | 'brand_asset'
+  url       String
+  label     String?
+  createdAt DateTime @default(now())
+
+  @@map("product_images")
+  @@index([productId, type])
+}
+
+// ─── Trend Signals ────────────────────────────────────────
+model TrendSignal {
+  id             String   @id @default(cuid())
+  productId      String?
+  product        Product? @relation(fields: [productId], references: [id])
+
+  source         String   // "reddit" | "google_trends"
+  keyword        String
+  topic          String
+  relevanceScore Float    @default(0)
+  urgency        String   @default("normal") // "breaking" | "rising" | "normal"
+  rawData        Json
+  usedInBriefAt  DateTime?
+  expiresAt      DateTime
+  createdAt      DateTime @default(now())
+
+  briefs         ContentBrief[]
+
+  @@map("trend_signals")
+  @@index([createdAt])
+  @@index([source, createdAt])
+  @@index([productId, createdAt])
+}
+
+// ─── Content Briefs ───────────────────────────────────────
+// Status lifecycle: pending → prompts_engineered → seo_ready
+//                 → scheduled → producing → produced
+//                 → quality_approved → posted | quality_failed | failed
+model ContentBrief {
+  id            String       @id @default(cuid())
+  productId     String?
+  product       Product?     @relation(fields: [productId], references: [id])
+  trendSignalId String?
+  trendSignal   TrendSignal? @relation(fields: [trendSignalId], references: [id])
+
+  platform    String // "tiktok" | "instagram"
+  pillar      String // "Education" | "Social Proof" | "Product Demo" | "Trend Hijack"
+  hookPattern String // one of 8 hook types
+
+  // Raw brief from ContentBriefAgent
+  brief Json // Full ContentBrief object
+
+  // Engineered prompts from PromptEngineerAgent
+  engineeredPrompts Json?
+
+  // SEO metadata from SEOOptimiserAgent
+  seoMetadata    Json?
+  seoOptimisedAt DateTime?
+
+  // Video production outputs
+  videoUrl     String? // Supabase Storage URL
+  videoUrl_1x1 String? // Square format
+  videoUrl_16x9 String? // Landscape format
+  thumbnailUrl  String?
+  voiceoverUrl  String? // Cached ElevenLabs audio
+
+  // Quality control
+  qualityReport  Json?
+  qualityRetries Int   @default(0)
+
+  // Status + error tracking
+  status    String  @default("pending")
+  errorLog  String?
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  schedules PostSchedule[]
+
+  @@map("content_briefs")
+  @@index([status])
+  @@index([platform, status])
+  @@index([createdAt])
+  @@index([productId, status])
+}
+
+// ─── Post Schedule ────────────────────────────────────────
+model PostSchedule {
+  id        String       @id @default(cuid())
+  briefId   String
+  brief     ContentBrief @relation(fields: [briefId], references: [id])
+  productId String?
+  product   Product?     @relation(fields: [productId], references: [id])
+
+  platform     String   // "tiktok" | "instagram"
+  scheduledFor DateTime
+  slot         String   // "07:00" | "12:00" etc.
+  timezone     String   @default("UTC")
+
+  status String @default("queued")
+  // queued | posting | posted | failed | skipped
+
+  postedAt        DateTime?
+  platformPostId  String?
+  platformPostUrl String?
+  retryCount      Int       @default(0)
+  errorMessage    String?
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  analytics PostAnalytics[]
+
+  @@map("post_schedule")
+  @@index([platform, scheduledFor])
+  @@index([status, scheduledFor])
+  @@index([productId, scheduledFor])
+}
+
+// ─── Post Analytics ───────────────────────────────────────
+model PostAnalytics {
+  id             String      @id @default(cuid())
+  scheduleId     String
+  schedule       PostSchedule @relation(fields: [scheduleId], references: [id])
+
+  platform       String
+  platformPostId String
+  fetchedAt      DateTime @default(now())
+  windowHours    Int      // 24 or 168 (7 days)
+
+  views            BigInt @default(0)
+  likes            BigInt @default(0)
+  comments         BigInt @default(0)
+  shares           BigInt @default(0)
+  saves            BigInt @default(0)
+  reach            BigInt @default(0)
+  impressions      BigInt @default(0)
+  watchTimeSeconds BigInt @default(0)
+  engagementRate   Float  @default(0)
+  linkClicks       BigInt @default(0)
+
+  rawResponse Json?
+
+  @@map("post_analytics")
+  @@index([scheduleId, windowHours])
+  @@index([platform, fetchedAt])
+}
+
+// ─── Strategy Memory ──────────────────────────────────────
+model StrategyMemory {
+  id        String   @id @default(cuid())
+  productId String?
+  product   Product? @relation(fields: [productId], references: [id])
+  weekKey   String   // "2026-W15" — unique per product
+
+  topHooks        String[] // Ordered by engagement rate
+  topPillars      String[]
+  bestTiktokSlots String[]
+  bestIgSlots     String[]
+
+  avgEngagementRate Float @default(0)
+  avgViewsTikTok    Float @default(0)
+  avgViewsInstagram Float @default(0)
+  totalVideosPosted Int   @default(0)
+
+  insights    String // Claude's weekly narrative
+  adjustments Json   // Structured strategy adjustments
+
+  createdAt DateTime @default(now())
+
+  @@unique([productId, weekKey])
+  @@map("strategy_memory")
+}
+
+// ─── Platform Tokens ─────────────────────────────────────
+// Stores OAuth tokens per platform — never put in env vars
+model PlatformToken {
+  id            String   @id @default(cuid())
+  platform      String   // "tiktok" | "instagram"
+  accountId     String   // Platform-specific account/user ID
+  accountHandle String?
+
+  accessToken  String    // Encrypted at rest via Supabase Vault
+  refreshToken String?
+  expiresAt    DateTime?
+  scopes       String[]
+
+  isActive   Boolean  @default(true)
+  lastUsedAt DateTime?
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+
+  @@unique([platform, accountId])
+  @@map("platform_tokens")
+}
